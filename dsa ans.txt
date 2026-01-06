@@ -1,0 +1,115 @@
+1. What is Python and why is it popular in Data Science?
+Python is a high-level programming language known for simplicity and readability.
+It’s popular in Data Science due to powerful libraries like NumPy, Pandas, and scikit-learn.
+
+2. Difference between List, Tuple, Set, and Dictionary
+List is ordered and mutable, Tuple is ordered and immutable.
+Set is unordered with unique elements, Dictionary stores key–value pairs.
+
+3. What is a Lambda function?
+A lambda function is a small anonymous function defined using the lambda keyword.
+It is used for short, one-line operations.
+
+4. What is map(), filter(), reduce()?
+map() applies a function to all elements, filter() selects elements based on a condition.
+reduce() aggregates elements into a single value.
+
+5. Difference between NumPy array and Python list
+NumPy arrays are faster and support vectorized operations.
+Python lists are flexible but slower for numerical computation.
+
+6. What is Pandas used for?
+Pandas is used for data manipulation and analysis.
+It provides DataFrame and Series structures for handling tabular data.
+
+7. How do you handle missing values?
+By removing rows/columns or filling values using mean, median, or mode.
+Advanced methods include interpolation or model-based imputation.
+
+8. Difference between loc and iloc
+loc is label-based indexing.
+iloc is integer position-based indexing.
+
+9. What is Mean, Median, Mode?
+Mean is the average of values.
+Median is the middle value, Mode is the most frequent value.
+
+10. What is Variance and Standard Deviation?
+Variance measures spread of data from the mean.
+Standard deviation is the square root of variance.
+
+11. What is Correlation?
+Correlation measures the strength and direction of a relationship between variables.
+It ranges from -1 to +1.
+
+12. What is Machine Learning?
+Machine Learning enables systems to learn patterns from data.
+It makes predictions without explicit programming.
+
+13. Types of Machine Learning
+Supervised, Unsupervised, and Reinforcement Learning.
+They differ based on data labeling and learning approach.
+
+14. Difference between Regression and Classification
+Regression predicts continuous values.
+Classification predicts categorical labels.
+
+15. What is Linear Regression?
+Linear Regression models the relationship between input and output using a straight line.
+It predicts continuous values.
+
+16. What are assumptions of Linear Regression?
+Linearity, independence, homoscedasticity, and normality of errors.
+Multicollinearity should be minimal.
+
+17. What is R² score?
+R² measures how well the model explains variance in the target variable.
+Its value ranges from 0 to 1.
+
+18. What is Logistic Regression?
+Logistic Regression is a classification algorithm.
+It predicts probabilities using the sigmoid function.
+
+19. Why sigmoid function is used?
+Sigmoid converts values into a range between 0 and 1.
+This makes it suitable for probability-based classification.
+
+20. Difference between Linear and Logistic Regression
+Linear Regression predicts continuous output.
+Logistic Regression predicts categorical output.
+
+21. What is Margin in SVM?
+Margin is the distance between the decision boundary and nearest data points.
+SVM aims to maximize this margin.
+
+22. What are Support Vectors?
+Support vectors are data points closest to the decision boundary.
+They determine the position of the hyperplane.
+
+23. What is Kernel Trick?
+Kernel Trick transforms data into higher dimensions.
+It helps SVM handle non-linear problems.
+
+24. Types of Kernels
+Linear, Polynomial, RBF, and Sigmoid.
+Each handles different data patterns.
+
+25. What is C parameter in SVM?
+C controls the trade-off between margin size and classification error.
+High C reduces misclassification but may overfit.
+
+26. What is Train-Test Split?
+It divides data into training and testing sets.
+Used to evaluate model performance.
+
+27. Difference between Batch and Streaming
+Batch processes large data chunks at intervals.
+Streaming processes data in real time.
+
+28. What is ETL?
+ETL stands for Extract, Transform, Load.
+It is used to move and process data for analysis.
+
+29. Difference between Bias and Variance
+Bias is error from overly simple models.
+Variance is error from overly complex models.
